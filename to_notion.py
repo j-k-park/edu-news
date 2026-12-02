@@ -53,8 +53,18 @@ def page_payload(it):
     }}
 
 def main():
+    if os.environ.get("EDUNEWS_SKIP"):   # slot_check: 이번 시간대는 이미 수집함
+        log("이번 시간대는 이미 수집해서 건너뜁니다."); return
     if not (TOKEN and DBID):
         log("NOTION_TOKEN / NOTION_DATABASE_ID 가 없어 건너뜁니다."); return
+    try:
+        sync()
+    except (Exception, SystemExit) as e:
+        # 노션이 막혀도 실패로 끝내지 않는다 — 다음 단계(누리집 커밋)가 계속 돌아야 하므로
+        log(f"노션 저장 실패(누리집 갱신은 계속): {e}")
+        print(f"::warning title=노션 저장 실패::{str(e)[:200]}", flush=True)
+
+def sync():
     data = json.load(open(os.path.join(ROOT, "docs", "data.json"), encoding="utf-8"))
     cutoff = (dt.datetime.now(KST) - dt.timedelta(days=DAYS)).strftime("%Y-%m-%d")
     todo = [i for i in data["items"] if i["date"] >= cutoff]

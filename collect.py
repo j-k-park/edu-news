@@ -13,6 +13,7 @@ import os, re, json, time, hashlib, datetime as dt
 from urllib.parse import quote, urljoin
 from xml.etree import ElementTree as ET
 import requests
+from slot_check import skip_if_done
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(ROOT, "docs")
@@ -177,10 +178,13 @@ def from_board(office):
 
 # ---------------------------------------------------------------- main
 def main():
+    if skip_if_done():   # GitHub 예비 예약이 늦게 깨어났는데 이번 시간대(09·15시)는 이미 수집함
+        return
     cfg = load_cfg()
     tagmap = cfg["tags"]
-    today = dt.datetime.now(KST).strftime("%Y-%m-%d")
-    cutoff = (dt.datetime.now(KST) - dt.timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
+    started = dt.datetime.now(KST)   # 화면의 '최종 수집' 시각은 수집을 시작한 때(09:00·15:00 정시)로 적는다
+    today = started.strftime("%Y-%m-%d")
+    cutoff = (started - dt.timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d")
 
     os.makedirs(ARCH, exist_ok=True)
     prev_path = os.path.join(DOCS, "data.json")
@@ -225,7 +229,7 @@ def main():
     allitems = [i for i in items.values() if i["date"] >= cutoff]
     allitems.sort(key=lambda x: (x["date"], x["office"]), reverse=True)
 
-    out = {"generated_at": dt.datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
+    out = {"generated_at": started.strftime("%Y-%m-%d %H:%M"),
            "offices": [{"code": o["code"], "name": o["name"], "full": o["full"], "site": o["site"]}
                        for o in cfg["offices"]],
            "tags": list(tagmap.keys()) + ["기타"],

@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#012d63">
 <meta name="color-scheme" content="light">
 <title>교육청 브리핑 보드 | 전북특별자치도교육청</title>
-<meta name="description" content="전국 16개 시도교육청의 보도자료와 교육 뉴스를 매일 아침 자동으로 모아 교육청별로 보여 드립니다.">
+<meta name="description" content="전국 16개 시도교육청의 보도자료와 교육 뉴스를 매일 오전 9시와 오후 3시에 자동으로 모아 교육청별로 보여 드립니다.">
 <meta property="og:title" content="교육청 브리핑 보드 | 전북특별자치도교육청">
 <meta property="og:description" content="전국 16개 시도교육청 보도자료와 교육 뉴스를 매일 자동으로 한곳에.">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -93,15 +93,34 @@ h1{font-size:clamp(28px,3.8vw,40px); color:var(--navy); font-weight:800}
 .stat.hot b{color:var(--orange)}
 .stat.time b{font-size:16px; padding-block:6px 4px; white-space:nowrap}
 
-/* ---------- 오늘의 핵심 ---------- */
+/* ---------- 오늘의 핵심 (노션 토글처럼 제목 줄을 눌러 접고 펼침) ---------- */
 .brief{
   margin-top:18px; background:#fff; border:1px solid var(--line); border-radius:var(--radius);
-  box-shadow:var(--shadow); padding:18px 22px 16px; position:relative; overflow:hidden;
+  box-shadow:var(--shadow); padding:12px 16px; position:relative; overflow:hidden;
 }
+.brief[open]{padding-bottom:16px}
 .brief::before{content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--navy)}
-.brief-head{display:flex; align-items:baseline; gap:6px 14px; flex-wrap:wrap; padding-bottom:12px; border-bottom:1px solid var(--line-2)}
+.brief-head{
+  display:flex; align-items:center; gap:6px 12px; flex-wrap:wrap;
+  list-style:none; cursor:pointer; user-select:none; -webkit-user-select:none;
+  padding:6px 8px; border-radius:10px;
+}
+.brief-head::-webkit-details-marker{display:none}
+.brief-head::marker{content:""}
+.brief-head:hover{background:var(--bg-2)}
 .brief-head h2{display:flex; align-items:center; gap:9px; font-size:19px; font-weight:800; color:var(--navy)}
 .brief-meta{font-size:13px; color:var(--ink-3); font-weight:600}
+.tg{
+  width:22px; height:22px; border-radius:6px; flex:none; display:grid; place-items:center;
+  color:var(--ink-2); transition:transform .15s ease;
+}
+.brief-head:hover .tg{background:var(--line-2)}
+.brief[open] .tg{transform:rotate(90deg)}
+.tg-hint{margin-left:auto; font-size:12.5px; font-weight:700; color:var(--ink-3); white-space:nowrap}
+.tg-hint::after{content:"펼치기"}
+.brief[open] .tg-hint::after{content:"접기"}
+.brief-head:hover .tg-hint{color:var(--navy)}
+.brief-body{margin:10px 6px 0; border-top:1px solid var(--line-2)}
 .brief-list{
   list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
   grid-auto-flow:column; grid-template-rows:repeat(var(--rows,5),auto); column-gap:28px;
@@ -181,6 +200,7 @@ h1{font-size:clamp(28px,3.8vw,40px); color:var(--navy); font-weight:800}
 .office.today h2 .full{display:inline; color:#a14f00; opacity:.85}
 .office.today .items a:hover{border-left-color:var(--navy)}
 .spark{width:10px; height:10px; border-radius:50%; flex:none; background:var(--orange); box-shadow:0 0 0 3px rgba(240,125,0,.22)}
+.today-note{padding:8px 16px; font-size:12.5px; color:#a14f00; background:#fffaf3; border-bottom:1px solid #fbe3c4}
 .items{list-style:none; margin:0; padding:2px 0; overflow-y:auto; max-height:430px}
 .items li{border-bottom:1px solid var(--line-2)}
 .items li:last-child{border-bottom:0}
@@ -260,8 +280,10 @@ h1{font-size:clamp(28px,3.8vw,40px); color:var(--navy); font-weight:800}
   .items{max-height:340px}
   .office h2 .full{display:none}
   .site-foot .wrap{flex-direction:column; gap:14px}
-  .brief{padding:15px 16px 13px; margin-top:14px}
+  .brief{padding:10px 10px; margin-top:14px}
+  .brief[open]{padding-bottom:13px}
   .brief-head h2{font-size:17px}
+  .brief-meta{order:3; flex-basis:100%; padding-left:34px; font-size:12.5px}
 }
 @media (max-width:900px){
   .brief-list{grid-template-columns:1fr; grid-auto-flow:row; grid-template-rows:none}
@@ -294,17 +316,17 @@ h1{font-size:clamp(28px,3.8vw,40px); color:var(--navy); font-weight:800}
     <div class="hero-copy">
       <span class="eyebrow">전국 시도교육청 일일 동향</span>
       <h1>교육청 브리핑 보드</h1>
-      <p class="lead">전국 16개 시도교육청의 보도자료와 교육 뉴스를 매일 아침 자동으로 모아 교육청별로 보여 드립니다.</p>
+      <p class="lead">전국 16개 시도교육청의 보도자료와 교육 뉴스를 매일 오전 9시와 오후 3시에 자동으로 모아 교육청별로 보여 드립니다.</p>
     </div>
     <div class="stat-row">
-      <div class="stat hot" style="--c:var(--orange)"><b class="mono" id="s-new">–</b><span>오늘 신규</span></div>
+      <div class="stat hot" style="--c:var(--orange)"><b class="mono" id="s-new">–</b><span id="s-new-l">오늘 신규</span></div>
       <div class="stat" style="--c:var(--navy)"><b class="mono" id="s-all">–</b><span>수집 건수</span></div>
       <div class="stat" style="--c:var(--blue)"><b class="mono" id="s-press">–</b><span>보도자료</span></div>
       <div class="stat" style="--c:var(--teal)"><b class="mono" id="s-ai">–</b><span>AI·디지털</span></div>
       <div class="stat time" style="--c:var(--yellow)"><b class="mono" id="s-time">–</b><span>최종 수집</span></div>
     </div>
   </div>
-  <div class="wrap"><section class="brief" id="brief" aria-labelledby="brief-h" hidden></section></div>
+  <div class="wrap"><details class="brief" id="brief" aria-labelledby="brief-h" hidden></details></div>
 </section>
 
 <div class="wrap">
@@ -329,14 +351,14 @@ h1{font-size:clamp(28px,3.8vw,40px); color:var(--navy); font-weight:800}
 
 <p class="src-note">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
-  <span>매일 자동 수집 · 출처는 각 시도교육청 보도자료와 언론 보도이며, 제목을 누르면 원문으로 이동합니다.<span id="foot-note"></span></span>
+  <span>매일 09:00·15:00 자동 수집 · 출처는 각 시도교육청 보도자료와 언론 보도이며, 제목을 누르면 원문으로 이동합니다.<span id="foot-note"></span></span>
 </p>
 </div>
 
 <footer class="site-foot"><div class="wrap">
   <img src="assets/img/jbe-logo-white.png" alt="전북특별자치도교육청" width="199" height="36">
   <div class="fi-txt">
-    <div>정책국 미래교육과 AI·디지털담당 · (55065) 전북특별자치도 전주시 완산구 홍산로 111 · ☎ 063-239-3215 (평일 09:00~18:00)</div>
+    <div>정책국 미래교육과 AI 디지털 담당 장학사 박정교 · (55065) 전북특별자치도 전주시 완산구 홍산로 111 · ☎ 063-239-3215 (평일 09:00~18:00)</div>
     <div>이 누리집은 전국 시도교육청 소식을 모아 보는 업무 참고용입니다. 기사 내용의 사실관계는 원문으로 확인해 주세요.</div>
     <div class="copy">Copyright ⓒ 전북특별자치도교육청. All rights reserved.</div>
   </div>
@@ -371,7 +393,7 @@ function filtered(anyPeriod){
 }
 
 function itemHTML(i, withOffice, hideNew){
-  const isNew = !hideNew && i.collected_at === DATA.today;
+  const isNew = !hideNew && i.collected_at === DATA.newDate;
   return `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">
     <span class="it-title">${esc(i.title)}</span>
     <span class="it-meta">
@@ -384,17 +406,19 @@ function itemHTML(i, withOffice, hideNew){
     </span></a></li>`;
 }
 
-// 오늘 신규 칸: 기간 버튼과 상관없이 오늘 새로 모인 소식만, 구분·분류·검색 조건은 그대로 적용
+// 오늘 신규 칸: 기간 버튼과 상관없이 가장 최근 수집일(오늘 수집 전이면 그 전 수집일)에 새로 모인 소식만.
+// 구분·분류·검색 조건은 그대로 적용
 function renderTodayCard(){
-  const list = filtered(true).filter(i => i.collected_at === DATA.today);
-  const [, m, d] = DATA.today.split("-").map(Number);
+  const list = filtered(true).filter(i => i.collected_at === DATA.newDate);
+  const [, m, d] = DATA.newDate.split("-").map(Number);
   return `<section class="office today">
-    <h2><span class="spark" aria-hidden="true"></span>오늘 신규
+    <h2><span class="spark" aria-hidden="true"></span>${DATA.newLabel}
       <span class="cnt mono">${list.length}</span>
       <span class="full">${m}월 ${d}일 수집 · 전 교육청</span></h2>
+    ${DATA.newIsToday ? "" : `<p class="today-note">오늘 수집 전이라 지난 수집분을 보여 드려요</p>`}
     ${list.length
       ? `<ul class="items">${list.map(i=>itemHTML(i,true,true)).join("")}</ul>`
-      : `<p class="empty">오늘 새로 모인 소식이 없습니다</p>`}
+      : `<p class="empty">${DATA.newIsToday ? "오늘 " : ""}새로 모인 소식이 없습니다</p>`}
   </section>`;
 }
 
@@ -429,7 +453,7 @@ function renderTimeline(items){
         <span class="it-meta"><span class="kind ${i.kind==="보도자료"?"press":""}">${esc(i.kind)}</span>
         <span>${esc(i.source)}</span>
         ${i.tags.filter(t=>t!=="기타").map(t=>`<span class="tagpill">${esc(t)}</span>`).join("")}
-        ${i.collected_at===DATA.today?`<span class="new">NEW</span>`:""}</span></span></a></li>`).join("")}</ul>`;
+        ${i.collected_at===DATA.newDate?`<span class="new">NEW</span>`:""}</span></span></a></li>`).join("")}</ul>`;
   }).join("") + `</div>`;
 }
 
@@ -456,12 +480,15 @@ function renderTags(){
   };
 }
 
-// 오늘의 핵심: summarize.py 가 매일 만든 briefing.json 을 보여 준다
+// 오늘의 핵심: summarize.py 가 수집 때마다(09:00·15:00) 만든 briefing.json 을 보여 준다.
+// 노션 토글처럼 제목 줄을 누르면 접고 펼치며, 마지막 상태를 이 브라우저에 기억한다(처음엔 펼침).
+const BRIEF_OPEN_KEY = "edunews.brief.open";
 function renderBrief(b){
   const el = document.getElementById("brief");
   if(!b || !Array.isArray(b.points) || !b.points.length) return;
   const [, m, d] = b.date.split("-").map(Number);
   const isToday = b.date === DATA.today;
+  const hhmm = String(b.generated_at||"").slice(11,16);
   const todays = DATA.items.filter(i => i.collected_at === b.date);
   const officeHTML = list => {
     const shown = list.slice(0,4).map(o =>
@@ -470,10 +497,13 @@ function renderBrief(b){
   };
   const pts = b.points.slice(0,10);
   el.innerHTML = `
-    <div class="brief-head">
+    <summary class="brief-head">
+      <span class="tg" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M4 2.2 9 6 4 9.8z" fill="currentColor"/></svg></span>
       <h2 id="brief-h"><span class="spark" aria-hidden="true"></span>${isToday ? "오늘의 핵심" : "최근 핵심"}</h2>
-      <span class="brief-meta">${m}월 ${d}일 신규 ${Number(b.based_on||todays.length).toLocaleString("ko")}건 기준 · ${pts.length}가지 요약</span>
-    </div>
+      <span class="brief-meta">${m}월 ${d}일${hhmm ? ` ${hhmm}` : ""} 정리 · 신규 ${Number(b.based_on||todays.length).toLocaleString("ko")}건 기준 · ${pts.length}가지 요약</span>
+      <span class="tg-hint" aria-hidden="true"></span>
+    </summary>
+    <div class="brief-body">
     <ol class="brief-list" style="--rows:${Math.ceil(pts.length/2)}">${pts.map((p,n) => {
       const kw = String(p.keyword||"");
       const hits = kw ? todays.filter(i => i.title.toLowerCase().includes(kw.toLowerCase())).length : 0;
@@ -484,7 +514,14 @@ function renderBrief(b){
           ${hits ? `<button class="kw" data-kw="${esc(kw)}" aria-label="${esc(kw)} 관련 소식 ${hits}건 보기">관련 소식 ${hits}건 →</button>` : ""}
         </div></div></li>`;
     }).join("")}</ol>
-    <p class="brief-note">AI가 그날 새로 모인 소식의 제목만 보고 정리했어요. 정확한 내용은 원문으로 확인해 주세요.</p>`;
+    <p class="brief-note">AI가 그날 새로 모인 소식의 제목만 보고 정리했어요. 정확한 내용은 원문으로 확인해 주세요.</p>
+    </div>`;
+  let open = true;
+  try { open = localStorage.getItem(BRIEF_OPEN_KEY) !== "0"; } catch(e) {}
+  el.open = open;
+  el.addEventListener("toggle", () => {
+    try { localStorage.setItem(BRIEF_OPEN_KEY, el.open ? "1" : "0"); } catch(e) {}
+  });
   el.hidden = false;
   el.onclick = e => {
     const btn = e.target.closest(".kw"); if(!btn) return;
@@ -514,7 +551,12 @@ syncCtrlH();
 function boot(d){
   DATA = d;
   DATA.today = todayStr();
-  const nw = DATA.items.filter(i => i.collected_at === DATA.today).length;
+  // '신규' 기준일: 가장 최근 수집일. 오늘 수집(09:00) 전이면 그 전 수집일 것을 '최근 신규'로 보여 준다
+  DATA.newDate = String(DATA.generated_at||"").slice(0,10) || DATA.today;
+  DATA.newIsToday = DATA.newDate === DATA.today;
+  DATA.newLabel = DATA.newIsToday ? "오늘 신규" : "최근 신규";
+  const nw = DATA.items.filter(i => i.collected_at === DATA.newDate).length;
+  document.getElementById("s-new-l").textContent = DATA.newLabel;
   document.getElementById("s-new").textContent   = nw.toLocaleString("ko");
   document.getElementById("s-all").textContent   = DATA.items.length.toLocaleString("ko");
   document.getElementById("s-press").textContent = DATA.items.filter(i=>i.kind==="보도자료").length.toLocaleString("ko");

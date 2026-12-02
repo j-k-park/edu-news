@@ -41,6 +41,9 @@ def log(*a):
 
 
 def main():
+    if os.environ.get("EDUNEWS_SKIP"):   # slot_check: 이번 시간대는 이미 수집·요약함
+        log("요약 건너뜀: 이번 시간대는 이미 수집했습니다.")
+        return
     key, base = os.environ.get("BAZE_API_KEY"), os.environ.get("BAZE_API_BASE")
     if not key or not base:
         log("요약 건너뜀: BAZE_API_KEY / BAZE_API_BASE 가 없습니다.")
