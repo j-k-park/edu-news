@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 09:00",
+ "generated_at": "2026-12-18 15:00",
  "offices": [
   {
    "code": "seoul",
@@ -115,82 +115,82 @@
   {
    "office": "서울",
    "fetched": 87,
-   "new": 12
+   "new": 3
   },
   {
    "office": "부산",
    "fetched": 77,
-   "new": 10
+   "new": 4
   },
   {
    "office": "대구",
    "fetched": 77,
-   "new": 13
+   "new": 5
   },
   {
    "office": "인천",
    "fetched": 77,
-   "new": 14
+   "new": 8
   },
   {
    "office": "전남광주",
    "fetched": 103,
-   "new": 15
+   "new": 4
   },
   {
    "office": "대전",
    "fetched": 77,
-   "new": 18
+   "new": 9
   },
   {
    "office": "울산",
    "fetched": 77,
-   "new": 11
+   "new": 3
   },
   {
    "office": "세종",
    "fetched": 77,
-   "new": 13
+   "new": 7
   },
   {
    "office": "경기",
    "fetched": 77,
-   "new": 24
+   "new": 7
   },
   {
    "office": "강원",
    "fetched": 77,
-   "new": 20
+   "new": 2
   },
   {
    "office": "충북",
    "fetched": 77,
-   "new": 29
+   "new": 5
   },
   {
    "office": "충남",
    "fetched": 77,
-   "new": 21
+   "new": 5
   },
   {
    "office": "전북",
    "fetched": 103,
-   "new": 27
+   "new": 7
   },
   {
    "office": "경북",
    "fetched": 77,
-   "new": 19
+   "new": 6
   },
   {
    "office": "경남",
    "fetched": 77,
-   "new": 15
+   "new": 6
   },
   {
    "office": "제주",
-   "fetched": 75,
-   "new": 16
+   "fetched": 76,
+   "new": 5
   }
  ],
  "items": [
@@ -227,6 +227,71 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "16ff8ac586b69a0b",
+   "office": "충북",
+   "office_code": "chungbuk",
+   "office_full": "충청북도교육청",
+   "title": "충북교육청, 목도나루학교의 지속가능한 발전 방향 논의 : 네이버 블로그",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVW5iTnFGSy1EWUJmVkVxTzNJbThLcFhnSWlQUFlPcmZWaGczZElScG1DSlVvU1QyQVpiSzBEd055SWpIS09zbGhwYzRVYTk3UXY5TzVueW5COE1mdFlPRnlEbzBQN3QwdzR4WDZpcTZYLTVSbnY4cjUybHhLd1FzWGNoQ20td0hieTdsaTdzdw?oc=5",
+   "date": "2026-12-18",
+   "source": "Naver Blog",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "e510fd31e57b4946",
+   "office": "충북",
+   "office_code": "chungbuk",
+   "office_full": "충청북도교육청",
+   "title": "충북교육청, 청렴 ON스쿨로 학교 자율 청렴교육 강화 : 네이버 블로그",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1BWVHpuN0I2SS1VY3NnVXJ1RHBNb1N5WHlCa0lUalZxM1ZXU3lIeVZaM1ItUEtucVJDWThCaWstTmR1ck9fVVdNZVZ0OVNmUHpwRWdwZ2g4YWdjSzFmeE1pMVpSekRubEZmUnRRV0twRlBaNm5XaHcxWUJzblBoQ09QYnFwZi1rTUZ5TVMxaw?oc=5",
+   "date": "2026-12-18",
+   "source": "Naver Blog",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "005c37523ac4fda4",
+   "office": "충북",
+   "office_code": "chungbuk",
+   "office_full": "충청북도교육청",
+   "title": "충북교육청, 예비교사 성장 과정 반영한 교원 임용 방안 모색 : 네이버 블로그",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHFMU3cySnBoM21GdVlkY0Q0LTE2R216YV9YQW9vZnJ3ZnlKb2JNVVBFejFBOHd6ZWlDRXFHcThEQ3VjLXRKT1VUeDlFcmJSUHVDTmc1Yl9zWG9rLV82Y3NDa3RacTJBQnQ4enptT3hJWGdrc0tlRXNmZ3R1c1pSUE1nMkdsdVZIcDBZdk95RQ?oc=5",
+   "date": "2026-12-18",
+   "source": "Naver Blog",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "인사·조직",
+    "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "4036973f411a2258",
+   "office": "충북",
+   "office_code": "chungbuk",
+   "office_full": "충청북도교육청",
+   "title": "충북교육청 종합청렴도 3등급…윤건영 교육감 \"취약 분야 개선해야\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DcVVMMnhTZGtRaEZsbDJ5Zkdab0dKUl9hbktLQ1Bfb1lkT3lLZG4tTFpwRkFtdWx2bkN6SGdKdnJYVzViUWtYMDNWdkJHbXBSQTl5OHR1MTI1WXJK?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스핌",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "bc4e5cdc1a2e3510",
    "office": "충남",
    "office_code": "chungnam",
@@ -239,6 +304,73 @@
    "summary": "",
    "tags": [
     "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "8441d4fc2826d9ec",
+   "office": "충남",
+   "office_code": "chungnam",
+   "office_full": "충청남도교육청",
+   "title": "충남교육청, 2026학년도 충남 직업교육 토론회 개최",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wQzdJOUIxSTdZOVB0TkcydEZNMVpMZnAzZnRfZ2hwVmxkVXBqdTRpQ3JyVVpCNzF2dHlhbWtYMWlpS2hCUnVyemNiTUdYM19LOVp6N1F2S2o3TTRranUxZU91N2o2X3B2cDYwckFSLWlJOGNKT3c?oc=5",
+   "date": "2026-12-18",
+   "source": "굿뉴스365",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상",
+    "진로·입시"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "5f701a4dced0ef20",
+   "office": "충남",
+   "office_code": "chungnam",
+   "office_full": "충청남도교육청",
+   "title": "충남교육청, 교원안심공제 표준약관 검토 및 지원 확대 협의회 개최",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jcEMzX0xoY1UxcDE4NmlKZk45ZFhnTkxSTGxiU19zVGdtWE9hU0R3MHZpRGdaTUQ4aDloejlkZVNXVXh1S0YxQTFjek41UVFUN056ZmVsaHRDM0pKaTJDVGVmalBheDZmUzFPdTdsMDV2RlZaQmc?oc=5",
+   "date": "2026-12-18",
+   "source": "굿뉴스365",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상",
+    "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "245fb7ed66fa6c68",
+   "office": "충남",
+   "office_code": "chungnam",
+   "office_full": "충청남도교육청",
+   "title": "충남교육청, 2027년 교원안심공제 보호 범위·보장 수준 확대 논의",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWmZJMERMMTNLeVFuVUlKSzNGdkJTSTBLZTM1Rng2ZE45cGRha2NpMVB0bVA3VGlZTnBWWW9YM2FtLXQ4NXpBa2o0cmF2STI4S3Q0TmdBTk1TckRxbzlmNENORWdKRXdNU09ZWHcwazHSAXRBVV95cUxOaW9oR05SUDFsaks3QjlIMHEzbTJEcG5uOEY4aDl3X0RDbTRVSG5SeUgxakc2eWlxdTNWbGR3ZFgzZVBnZXZDNm1GTWxyMHd4d1NYQmUtWTY1V0JqSXF0X0FyMzBqNWNIUkhNdXk0TFNjS3RLVg?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스워커",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "60a106f22ff965d5",
+   "office": "충남",
+   "office_code": "chungnam",
+   "office_full": "충청남도교육청",
+   "title": "충남교육청, 제5회 인공지능 로봇 끝장 개발 대회 개최",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XMlJ1OTNfRUNtS3F6NkpHU1pCZlU5YXF0R19lek5JY2FMejIxVERHekduRjd6ZVNJM2ZxUEhQZWFjalhkbUVlTmx0QlN0TUxDU29EY0JBc00zS2NNRlNrUE0yM0pDcGJPTHNHOVFnLVjSAXRBVV95cUxPbkVKVjBoUGE2MjdRV0ZpNTRaSjdNZ29lX3I3b0w3ZHBjQnh1cVpRY1lCcWZwZURzOHNkdWhVZFNPbjdBR2I5QzlxRzcyTTlaWk5KOE5KNnRWc0dxd1A2SndPN3hxRFBoNnlGM1pOdXJPblBxNQ?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스워커",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상",
+    "AI·디지털"
    ],
    "collected_at": "2026-12-18"
   },
@@ -256,6 +388,70 @@
    "tags": [
     "학생자치·참여",
     "인사·조직"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "8945ed9837ea4414",
+   "office": "제주",
+   "office_code": "jeju",
+   "office_full": "제주특별자치도교육청",
+   "title": "[논란] 제주교육청 청렴도 2년 연속 하락…“행정 신뢰 회복 위한 구조 개선해야”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lUWMyOXBjOHRheklfUlg3SGlMRm5TaW1rTFFtUUp3bFBsbHpxTGlyRzBhdkpkZGVicjN0MUh3MDItOERJN0JIZGtoeG94RHRoRS05MEF6VFRTUHgyNVdFU0xjY0lJLUk2N2RsLQ?oc=5",
+   "date": "2026-12-18",
+   "source": "일간제주",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "4b3436805655acaa",
+   "office": "제주",
+   "office_code": "jeju",
+   "office_full": "제주특별자치도교육청",
+   "title": "제주교육청 정기인사 ‘임희숙 지방부이사관’ 승진·도서관장 임명",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xbU5SdzVZYlFCOXZpOVFuX0ZnTW90VXh0WmREanRYX3hBS0tBU1F2R01OWDJCWllJdTlJc3BrNE1QX2NrVXFTeGlJb2F3ZEV2ZlJ3Uk5aYjRycXBQUnk1NUx3c2daZWt1ekRucG80YjZ6cknSAXdBVV95cUxPbGZQWHhUb3puSUkxQTBxRmk2enVuZGFPQzkxTGVOcDFrczBBaV9LMHBIMDdWTkZoRXo3Z0lFZU9HU1pKX2hKU2dlWmEwbUJRWmVHMTlXNGt3WHF6T3pCZ2pKMHVPMDlvd2NEdXZmVGtVTy1FY0x4bw?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스프리존",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "인사·조직"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "91fab3c6fa60799b",
+   "office": "제주",
+   "office_code": "jeju",
+   "office_full": "제주특별자치도교육청",
+   "title": "학교에는 교사가 부족한데 재단에 현직 교사 파견?…이남근 의원, 제주교육청 인력 운용 질타",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vaXpNVS1ud0NiVjRaUlJkZVd0dm5FaHA4cE4zZ0puSHJ4b1M1VFpOV0ZMZG1XYWRqUGpfOXprczFxTXlPNkdjT0hKWkJUaXVrYWZCZGpocllVdUxFUVFTSGN6cnlsNTFSNXFLRQ?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스N제주",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "7533d0d617fd65aa",
+   "office": "제주",
+   "office_code": "jeju",
+   "office_full": "제주특별자치도교육청",
+   "title": "제주도교육청, 예방 중심의 촘촘한 학교 안전망 구축",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oV2lHMmxrTVJub0tGSUMwOHdRaXN5T0UyNzFyRjFSVmpJQUJjNV9BTXg4YXdDcW54UW9wU2ljSlFHQUNWM0cxeUI2SHM?oc=5",
+   "date": "2026-12-18",
+   "source": "시사일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "안전·생활"
    ],
    "collected_at": "2026-12-18"
   },
@@ -292,6 +488,166 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "c423e53738c34032",
+   "office": "전북",
+   "office_code": "jeonbuk",
+   "office_full": "전북특별자치도교육청",
+   "title": "전북교육청-익산시, 과학체험공간 조성 맞손…2031년 개관",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBudXlGNlVaSzh4aWtBVmI5Yk9ncDVEb041aTh5VVZDd1BaSlVFMDM0cUpveHA3TGZZeXRPUDItZkhHM0w5bFh4Yklmby1OVURlejFtazJBTXdXV2PSAWBBVV95cUxNckdsSndvanNKVGFuOF9HdjhKVjFpLVdrQkhSUG13NmtBY3hIWXZDTFVpM3hqVEh3R3hlVHBoaXJUSkNNWWhTZUJaa3d1NTlVSUsyVE8wVVJ5endaS1hzWHA?oc=5",
+   "date": "2026-12-18",
+   "source": "연합뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "학생자치·참여"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "83b92a5fd6addcc6",
+   "office": "전북",
+   "office_code": "jeonbuk",
+   "office_full": "전북특별자치도교육청",
+   "title": "전북교육청, 교육재정 운용 우수기관 선정…특별교부금 15억원 확보",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1UUVkUFBGYU9LS28weXBJRndWX3F0MHNXdmRjZDYwX2pPVHdxRDJ0Um9jYUNwYzlkLTJielZNeWZjQWV2MFAtanFuY2xfcTNmYzBMSQ?oc=5",
+   "date": "2026-12-18",
+   "source": "이투데이",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "adb7544d82b94a80",
+   "office": "전북",
+   "office_code": "jeonbuk",
+   "office_full": "전북특별자치도교육청",
+   "title": "전북교육청, 지방교육재정분석 '우수교육청'",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VNWVXMEJlTDl4aEtGWTB0ZFBRUkRNOGNCLUNCaUdPVlhHUXhjcDlqZjBiYWQ1XzZVZ2I3NEZCd3FEdW1ZajdfZkx0QQ?oc=5",
+   "date": "2026-12-18",
+   "source": "아이뉴스24",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "574b0e3d37ff9c75",
+   "office": "전북",
+   "office_code": "jeonbuk",
+   "office_full": "전북특별자치도교육청",
+   "title": "전북교육청 교육재정분석 우수교육청 선정…인센티브 15억 확보",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YT0NicXdmX2NhcThwRGdZeFRNNkkzX2VwV1piTzBrZ0FNamdpTlhZYjBRMTl2blZGVkNuRGs1OU5QN0FRam5uREt2QXpkdmd6aWVldg?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스1",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "f7f4502003a9a4cb",
+   "office": "전북",
+   "office_code": "jeonbuk",
+   "office_full": "전북특별자치도교육청",
+   "title": "전북교육청, 지방교육재정분석 우수교육청 선정",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DVmhVR2d1eWYyUWxhZFNCQVRvQjRoMzFSam5Pd3hVVHBnRlRQdXhPY0FfTE5LZWdKc0FQMEpoUGRGanVUWHVjaVlBOW1qdGFwTXBiYWRPYlBrZElRSmdqS01tazBFSUdQamc?oc=5",
+   "date": "2026-12-18",
+   "source": "전북제일신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "09df75124273162f",
+   "office": "전북",
+   "office_code": "jeonbuk",
+   "office_full": "전북특별자치도교육청",
+   "title": "전북교육청, 지방교육재정분석 우수교육청 선정…인센티브 15억 확보",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yY1piM0g4RWk0TGpBMnNOcXZpQU1kZE9HMi01THhxS1Q0cy1IWGdGVjV6MnBkeUd3YUpJejV1RzFJOW5ZXzlxMTlZUW04U01HbzlRZUpYVHlwd1duUjFDeFdjd2VkTnlL?oc=5",
+   "date": "2026-12-18",
+   "source": "투데이안",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "7d85a6fcdebc08b3",
+   "office": "전남광주",
+   "office_code": "jeonnamgwangju",
+   "office_full": "전남광주통합특별시교육청",
+   "title": "전남광주교육청, 학생가장 · 위탁가정 학생 지원",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvMjI1R1oyN05vLXVDNXl2YU1sNnZsTFFBZWMwS1NzSGdlVkNWc2FyajRsSUoxakZxTkN3SGUzdW1oTTZac1pMSWJzcU5uaTcwRkdXQ2laaVZ0Y3Bnc3N2NHhQU3ozdGg1MlE?oc=5",
+   "date": "2026-12-18",
+   "source": "전남인뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "a143e4248fbc131c",
+   "office": "전남광주",
+   "office_code": "jeonnamgwangju",
+   "office_full": "전남광주통합특별시교육청",
+   "title": "전남광주교육청, 학생가장·위탁가정에 따뜻한 겨울 선물",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zNTcyWURDbnpVSlhFbWFVcU4xaDNldkV6UnFPVDJKd1BNelhBbFdNYkRMMks3MjJqSGsyOTRORDhFVmgyamQ4cnNDSzJPMXFBMDJ5OV9mZlZiaU1aN1d4TDUxUlNhS29iUTdoTg?oc=5",
+   "date": "2026-12-18",
+   "source": "호남교육신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "9e4d082316aa0ec1",
+   "office": "전남광주",
+   "office_code": "jeonnamgwangju",
+   "office_full": "전남광주통합특별시교육청",
+   "title": "전남광주교육청, 학생가장·위탁가정에 '겨울 나눔 꾸러미' 전달",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOYjRJSnV1NEFTQmwwZklVVjdKNm1TTG8ydkhDVDBjTW5xd1llN2pxSV9mU2RXVWFLd0xrSko5eGM5YnFIcUp6RmZROUpTYU1kaWNFUkVTb3VXWmlSdUdLWi1vaU1lUWtWSzdwLXEyN2vSAXRBVV95cUxNZ0NPVGcwakxqRGxVc0hNd0FBX3hLQ0o1QV8xaWpmRUVwbWpxQ2RKb1ZlM05XaU9EVkh6bW9tNFM1R3I0ZW1EVE9CWkdlVkNIalpnN2g5NUVCUThKMlhlUmduNDdPZ1lGYXFmRUlELU9pbkp0OQ?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스워커",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "dc877248401b7a7f",
+   "office": "전남광주",
+   "office_code": "jeonnamgwangju",
+   "office_full": "전남광주통합특별시교육청",
+   "title": "전남광주교육청, 지역 생태 탐구와 에너지 전환 교육 연계",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MMFJLYzdBdEV4X1NaYnlqSjM0aERoU0xXWnNuSFc2LTVNX0pSbGExWDNZR3BHNkx3NXZPUm5CUjRJX1ZJdVU0M2k0YXlveExVX2ZfcGJlQW5ua1B0OUEwcVBZeFdRa0pKZ1BVdVRqZkl3MUVLN2trd29LeElCQQ?oc=5",
+   "date": "2026-12-18",
+   "source": "www.thepowernews.co.kr",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "204715e479526685",
    "office": "인천",
    "office_code": "incheon",
@@ -324,6 +680,136 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "cd942c5c00de7706",
+   "office": "인천",
+   "office_code": "incheon",
+   "office_full": "인천광역시교육청",
+   "title": "인천시교육청-오사카부교육청, '읽걷쓰AI' 기반 미래교육 협력 강화",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sRFozZ21kaVhzekJad2hRMzc4S0ZMdE95T1JPbTc3Ri1kTm1aLUJqRHdEcmtfcW5BbG9vdDlEVFFXZ1dPRG04VnQxQUlqZmR1N2VyamExb3h6UEoxRnFTal9WQkdkTmZEdnFYd3hodmdUUdIBdkFVX3lxTE5hUnFBa0o4Zkw3VDJ6YjdOdDUteE9SQmlvYlFYM1VpX0dpb3BJamQxRTVQY2FXdkQyRHh3MXpsZGx2dE5YVHdGano3NzBhcFR4WHBKT1gwdkJVU1I2N2xNNzlXME9raGxCYVhCN0EzVXpFT2FYZkE?oc=5",
+   "date": "2026-12-18",
+   "source": "LG헬로비전",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "AI·디지털"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "ebbf9df9563f8441",
+   "office": "인천",
+   "office_code": "incheon",
+   "office_full": "인천광역시교육청",
+   "title": "인천시교육청, AI진로교육원 개원 준비 본격화",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Y0ZDNjZPeG42d2tJbmtqeVJOUDdsd3A3eTlRSmtSZTVHRXZ3d2xWRGZzelB6ZS1ibHBXR0VpcF9UVmF2dzUwM2tqSjh3NjVoSjk2NVU2MUpSSmJjM2dfOHhBeGQ?oc=5",
+   "date": "2026-12-18",
+   "source": "매일일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "진로·입시",
+    "AI·디지털"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "f6c588e810c20441",
+   "office": "인천",
+   "office_code": "incheon",
+   "office_full": "인천광역시교육청",
+   "title": "인천시교육청, 일본 오사카와 ‘읽걷쓰AI’ 교육협력 확대",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiUFc5U0t4cTZWZ1V3aDJCWkdqb0tHaS1DMVp1ZUhVWlNCbkVmUjNhVjNsUjJCam9abG1jTW5KdFFMWGFFNnMteWxHa3lKeFFZcWktNmIwQlRGU0JTTnRGUmlJMm8?oc=5",
+   "date": "2026-12-18",
+   "source": "매일일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "AI·디지털"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "05a3fb37afb8ca19",
+   "office": "인천",
+   "office_code": "incheon",
+   "office_full": "인천광역시교육청",
+   "title": "인천시교육청, 2027년 무상급식 평균 단가 3% 인상",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96YzVzWmxIYzdJemU0bFVXN0ZfcXRjSDRlUDF2cUY1akhiaVc5dERfbUZWbVRoVTlrUEQ3X3hOODBDcEZuNTJ1bzlhVHhPYi1ETkR4M0pXSU54X2cxb2xVMFNHWXdjQXdfUWpvcnRYLVpKUdIBdkFVX3lxTE5ydlJOeXpSLUhkc0w1TmRuM3B3N2p4bHdSY0w2cUk2UmNJNkgxUDh6WVQ5TlFuNmc4WF9aaThuUEk4WHZNZEpwTmhRMGxoNkJaTGZQLThmOE9EekJBOFJCbW5kTFBwYV9HVzFjU1NTSFlwU0UzNHc?oc=5",
+   "date": "2026-12-18",
+   "source": "LG헬로비전",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "예산·시설"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "df1a23e317835e15",
+   "office": "인천",
+   "office_code": "incheon",
+   "office_full": "인천광역시교육청",
+   "title": "인천시교육청, 2030년 인천 AI진로교육원 개원 준비 본격화",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNWEdZbzd1OEJKSVM0N3NjNGtnRlRHekZUNk5zcGNBRlk3Yjc5cjQ5NXVrLU15T0QyUTdBTWJ3VFB2Y1hPU2t4OTJZLXRZRkFNdnJ5blptRTZ5UG5taWlmMmRocVBrRG9OU1lUOXlLdGgxQdIBdkFVX3lxTFB2MkdjalhlcHNtdGlqUG50TmxwclBPRnR6YTlvTFM1Uk5fQkNrczFRTm9kQjh2bHRaeXc0ZGRSMFVFMXdrSVRCYnU2SHZvM2JlOGcxQ1BRUTNublNiRnNPdUVJSGVXQnhFY2FBU01xMEwyb3hfYVE?oc=5",
+   "date": "2026-12-18",
+   "source": "LG헬로비전",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "진로·입시",
+    "AI·디지털"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "7c801ccd2dfc3f62",
+   "office": "인천",
+   "office_code": "incheon",
+   "office_full": "인천광역시교육청",
+   "title": "인천시교육청, 내년 무상급식 단가 3% ↑…2906억 투입",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03TjdpS3QybzN3SGo5VVBQOFJGYXhkcHBHOGpqajVVSVJ1blF6ZVZlc0ZFRGtsZmxmRzIzRGFZYnlIWk9WUFA5Y0loQlFEdmlFWjZacG9IUHc5dWcwXzdEcElMRWgxdHZCQVZnNXN4TjNZQk93WVZwNm5vUDA?oc=5",
+   "date": "2026-12-18",
+   "source": "비욘드포스트",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "예산·시설"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "31ce61565ab47405",
+   "office": "인천",
+   "office_code": "incheon",
+   "office_full": "인천광역시교육청",
+   "title": "인천시교육청, 강화교육발전특구 3년 성과…A등급 달성",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85NDVmSWNZMWRFc3pvTS1sSEVkMzhKdllmWVhjdmNwZWVpaFhkd0t5RlEzZDhRN1kzalNIakZ5MG5YbzlwdmRCaUF6Vjg2VjRlcG56WHJFX2hZNmkzdVdTZFk3c28?oc=5",
+   "date": "2026-12-18",
+   "source": "매일일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "50574614a00cd23d",
+   "office": "인천",
+   "office_code": "incheon",
+   "office_full": "인천광역시교육청",
+   "title": "인천시교육청, 무상급식 지원 단가 3%↑…품질 향상 추진",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wQlJhWWhlVGFKdUtQRGlfZE55MHlrWHdtUlpkZktUb1ZtSndoXzh2THJvZ05lN2lCaHlGWGlCbURxUFJLZV9FeW9RMmV1LVROWkR4UG1Eb3MwSkRQQWozbUF6bkRZRzlyV0NDSmpB?oc=5",
+   "date": "2026-12-18",
+   "source": "OBS경인TV",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "예산·시설"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "37473122598e46b4",
    "office": "울산",
    "office_code": "ulsan",
@@ -332,6 +818,135 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWandCa3VZOHIwTjF0WTRIcUUwUWpTcEU0bWZjSTM2RlFBcE40RlNWOTlOd29KZnpMUlVyUDI5SGhRWkVDa09UTlp5NjBic2JjMF9Ba19rcEVMZnphLVpzR2pHbkpfVExWemE4Wg?oc=5",
    "date": "2026-12-18",
    "source": "경상일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "08177160d8bc059d",
+   "office": "울산",
+   "office_code": "ulsan",
+   "office_full": "울산광역시교육청",
+   "title": "울산시교육청, 전국 AI·디지털 교육혁신 공모전서 역대 최대 성과",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zcy1mRXlNT0lqNnd1YW8zalAzOHNaVGk0eFJCYlQwRm5VMUVTWHJhRmZqc2VLajJhWWpFLUpiS1VPWjlZNlkyZHRRTG5DTEtKY3NtRnlqampFQlBnRnFMV3BkV1o0d05OcVJjSkRB?oc=5",
+   "date": "2026-12-18",
+   "source": "울산종합일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "AI·디지털",
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "396e1c4f0a164321",
+   "office": "울산",
+   "office_code": "ulsan",
+   "office_full": "울산광역시교육청",
+   "title": "울산교육청 \"올 한 해 교육공동체 신뢰회복에 나름의 성과\"",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01U2VXZHhLZVI5TlU1MlB0ak5jTHh6VW1nWlpndER3c2xPN1BjZURtU3FmLXREYmFOZVRzVDd1OUVHTUs0OC1xTm4wWXRLM3dXd3c?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스1",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "abe3050c7e437995",
+   "office": "세종",
+   "office_code": "sejong",
+   "office_full": "세종특별자치시교육청",
+   "title": "세종시교육청, 국제교사 콘퍼런스 개최",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50MGlTVERlM0QxMGU5WHUyNWhWTDhXYkFuNW8wTUZGeGhGT0xOZ0lseXl1bE5rWUM4NEpyUzZYSG5DYXphMnowME5FeHpRVTBJV1o3ZlhTQ2FBTGRHLTV0cV9uQVVXMTdVeVRZUVZWT0U?oc=5",
+   "date": "2026-12-18",
+   "source": "로컬투데이",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "b4b79f29e6c7e370",
+   "office": "세종",
+   "office_code": "sejong",
+   "office_full": "세종특별자치시교육청",
+   "title": "세종시교육청, 국제교사 콘퍼런스 개최…세계시민교육 교류 확대",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HNGtLY2dkcWlBcXZhLWZid0ctUkVtSEJnUjR6aXdkRENwWWR4Zkl3czhNYzNZMXV5dVVtOU1PcGJhRDgzSFNhT1VxTTRkd1NCVERzdjIzUDVrNXRJd2dZ?oc=5",
+   "date": "2026-12-18",
+   "source": "더팩트",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "a6c6ada642e34c45",
+   "office": "세종",
+   "office_code": "sejong",
+   "office_full": "세종특별자치시교육청",
+   "title": "세종시교육청, 2026 국제교사 콘퍼런스 성료... 교원 120명 소통",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iS2xQT0d5NzBha0pVZnlsR2RpRnBCUm5NZm5zck9WbXhwdEozdHI2RWlreGdVMHU5cENHckJPRVRGVFpqbFRkeEoyVDMyX2lGQWhUY2N2bWxxa2JlNEJSRk9hLWhwRy1XbFdZVVNYR0vSAXRBVV95cUxNT3NrbnlJallSYjEyNTdTU3NZUm5sMmcza3dIdFpWYkJHanBsNThlZ1hCVnlrMmhDajB5LTZkN05fakRWQ3N0dHB0WUZTVkg5TUVqbnNYbTJjUHFhek5VM01FVmNEQnRVSDFSTnRSMnNDcHFZTw?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스워커",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "33bba23cf9577047",
+   "office": "세종",
+   "office_code": "sejong",
+   "office_full": "세종특별자치시교육청",
+   "title": "세종시교육청, 국제교사 콘퍼런스서 교과 연계 국제교류 사례 공유",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NOWsxQlY1SFJxTTJteWoxUThDSzA1MVctbzZDNXR6TWI3My1SRWhzc01CWUtEaU9uc09Ra2pmY2ttUjU5LV9nSmVxUnllM0hsbzhDQ3lMa0JuQ0R1eGZDM2tiVmctYU52cnc?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스티앤티",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "8ca58723384401e3",
+   "office": "세종",
+   "office_code": "sejong",
+   "office_full": "세종특별자치시교육청",
+   "title": "세종시교육청,‘2026 세종 국제교사 콘퍼런스’성황리 개최",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12blRhZ25qY3VKQmZfWUlkZlJ4dmpzbWk5QkNCVkptRGY3ZnJiODE1ZVlTbmNmbTc3THhWRF9TUkZXNkVtMjExdzQ3aDR3RkY3OTFwaGg5TURvV1VpOTBiR19VTkMwWkFKQ2ZJNW9aSldKZ2Z6dFE?oc=5",
+   "date": "2026-12-18",
+   "source": "굿뉴스365",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "e14b4dacf7669748",
+   "office": "세종",
+   "office_code": "sejong",
+   "office_full": "세종특별자치시교육청",
+   "title": "세종시교육청 강미애 교육감, 국제교류 성과 자찬 속 `2027학년도 미래형 교류` 선언",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9GYUV6aGRxWC1rX3FQZUFKd2ZPc3BPc25sMUJoYlU4NVpoYkZaWGgzc0UybjFGcnJxWENRQXNFMTRoV20x?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스파고",
    "kind": "뉴스",
    "summary": "",
    "tags": [
@@ -372,6 +987,54 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "6302a57bffb7ae8e",
+   "office": "서울",
+   "office_code": "seoul",
+   "office_full": "서울특별시교육청",
+   "title": "서울시교육청-민주평화통일자문회의 업무협약",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mZFBOVVBnVHFrSzMtek5aMXFXUXdSQkFRQnpFTmVqeWpEUTRDQ0prVnVGV1BPZTBleEpwYUNWUDlhNnRDeTBkRHlnU0NuRFZDOVdDbURsSVppZ3JTRTh6Wno4MHhGT0Q0?oc=5",
+   "date": "2026-12-18",
+   "source": "에듀프레스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "3f0f90098190b9aa",
+   "office": "서울",
+   "office_code": "seoul",
+   "office_full": "서울특별시교육청",
+   "title": "서울시교육청·헌법재판소, 학생 100명과 ‘헌법, 우리 곁에’ 토크콘서트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xcXpBcTU1ZEFna1ZmTzVCcDdBWW1xYXRhUjJsSC1LQV9BbEVpVzVqeU5IWEJBT1RsWF95Zk1DR1NQSlJWaHFLcmNfY2lRcjczZEZWZXQwUGVMUXJpcHVmOTlxall1a2tySVpPc1dlQUlRZTDSAXdBVV95cUxOcVAwVTk3VHpjOG5xYnlyWDhaa0dLTE12bldmazBTUXRLVVFoVUMzS0VRVEl2ZUZZR3FKREhDR2R0OTRNSHF0LUNqWGlsS3VCQklfdUFiNnJPb0VkTV85LWxZMUpmTGdmVG5PSjM0MTkwUWozSjd3NA?oc=5",
+   "date": "2026-12-18",
+   "source": "핀포인트뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "371328c73b8caa9f",
+   "office": "서울",
+   "office_code": "seoul",
+   "office_full": "서울특별시교육청",
+   "title": "서울시교육청, 교육급여 바우처 미신청 가정 현장 접수 운영",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MTWI2cjE5U200b0hGMGtGXzVFU0hrSjRsSWFsOWRmeWZCcGlSV2FMbEMwTmlhR2Y3WTBZZzhzWGRtQVRWSEhibEI1S1lyTkt6SnhhbFVYNFNJdDI1cW9iOU1wbUxYSG5vV0FoSDV3?oc=5",
+   "date": "2026-12-18",
+   "source": "전국매일신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "99787915f6887bf4",
    "office": "부산",
    "office_code": "busan",
@@ -384,6 +1047,248 @@
    "summary": "",
    "tags": [
     "교육과정·수업"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "1fe57449d8c435ba",
+   "office": "부산",
+   "office_code": "busan",
+   "office_full": "부산광역시교육청",
+   "title": "부산시교육청·부산시, 어린이집 우수 수업사례 12편 선정",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wUXJCX2I1dGpxLWhOSzE2NHFOMUxrdXpPR0NORlFJcFMyanp0S3hYcFR5aWZNZktRNnFicDJsNU41X0JJd2tuX29JY3hDeG5jVkw3UHBKcDdDWFR0RndIMw?oc=5",
+   "date": "2026-12-18",
+   "source": "아시아경제",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "교육과정·수업"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "eeb9081e8d8bf266",
+   "office": "부산",
+   "office_code": "busan",
+   "office_full": "부산광역시교육청",
+   "title": "부산교육청·부산시, 어린이집 우수 수업사례 12편 선정…현장 확산 추진",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wVGFjc2NVYWhfUmFrSWlvSk1tMXktZDJUYTVaUGY4NkRJVnVyUU1zN0ZuRGt5SEpmbGFuMVhhcGlINlM0aWV5ajNzaVpiR1Yzc1lqYkE0czdIN0hpcjNDZHNhWDRzdnNOMzBF?oc=5",
+   "date": "2026-12-18",
+   "source": "CNB뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "교육과정·수업"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "0800258fe5f4412c",
+   "office": "부산",
+   "office_code": "busan",
+   "office_full": "부산광역시교육청",
+   "title": "부산시교육청-부산시, 어린이집 수업사례 12편 선정·시상",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwbVRCUWs2RkRWeXcxaGpCc3VkX2UxdjY1NFlvQ05KMHhIVWpiY1JwOUtXUXE3VllpZFRtejNWOC1FTHRzVDJlR3pScldJTmRSZlBOdWFjUE5IT0t2aWRvekx3MA?oc=5",
+   "date": "2026-12-18",
+   "source": "경남도민뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상",
+    "교육과정·수업"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "d9a8b22645986f8d",
+   "office": "부산",
+   "office_code": "busan",
+   "office_full": "부산광역시교육청",
+   "title": "[교육소식]부산교육청, 어린이집 수업사례 공모 시상 등",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DTlctZTJNZ0tSdWRDaW1DVUR3dVY5a1VzVHdrN2pDX0NFLV96bHg2Z3ozSHVyRV9yejcwVFhVQXpxSDBjOVMzU3AzRUJPT3A4WmlFWF9qWTVQV09ZUmhIcUltOXBnVjJ4T3V0ZEstbE1NekVoNFdweNIBeEFVX3lxTE1DTlctZTJNZ0tSdWRDaW1DVUR3dVY5a1VzVHdrN2pDX0NFLV96bHg2Z3ozSHVyRV9yejcwVFhVQXpxSDBjOVMzU3AzRUJPT3A4WmlFWF9qWTVQV09ZUmhIcUltOXBnVjJ4T3V0ZEstbE1NekVoNFdweA?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴시스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상",
+    "인사·조직"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "afe19b36990bd987",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 환경친화적 운동장 조성 외부재원 25억6100만원 확보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MTzFYdTd0QkNwWUc2aEVHVUhQWUkxa3JtaEVHRW5mRnUyY1l0SEtacWstbzhRZWFKenZsMF9hZ1NZUUhBbXJHWlEyVHRSYWFvcTcwZENjeV85dnhCbWxXS2Naa180aFptRmNQYmtmVng?oc=5",
+   "date": "2026-12-18",
+   "source": "신아일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "0df8e564bf8043e4",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 학교 운동장 4곳 정비…25억 6100만 원 확보",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VSjRWUnZwc0lhRTFuUUxnZjFkelF3SUNtUVNiV0ZIWXVqMVJLYmprYWR0ZFFQdWdMdkF5V0RnVW9ReUdPM2NoTHlENUFNaUJzbHpWbko3WV9JMnFJc2hxQlBMS0Q3cllEbnc?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스티앤티",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "abd741e8b75e4cea",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 노사 갈등 조정·관리자 현장 대응 역량 강화",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03MV9TeXlwT2VBTnpjdVdZaEhkdzFqN042Y3Z6SXBBamdicFhnbTFDUGUwOHpjcGtjakt0Mmp2VzVqcUZxUnpodEdyVVJWa2MzeVg0QjI2SlQ0b2YwREVMbXlYZ0NHUVg2T2c?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스티앤티",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "0c061e2ad5ccc34f",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 내년 학교운동장 조성에 외부 재원 25억 6,100만 원 확보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEbWNzMGhSbXg4V0hyUVB0ZnpMc0lzeXhtd3lDYWV6eWc3MWtqZ01HN1Q1RU83dDktRE0zZmdBcDdrUTlPUGZDZF9OMjZYNVpOVHJwWFdhUEF0VnRuTEJWT1JTbXV2R2h5cEZuSVhaR1rSAXRBVV95cUxOWldGLWp2WDJsODd1cjF5RWdaUExxV1daSFhFNTN2Uk91bEhZZkZ3alUyMXVFeWhrTVFQdk9tSEdETEYyQmNkZElWbGM4Q1UwQUtCbWF3N3JNWVpwS2lBMDhMUnlsQ25XMUx2RGpqdlk1YTVsSA?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스워커",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "566fcc4b1096a398",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 환경친화적 운동장 조성사업 외부재원 25억 6,100만원 확보",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZQXR6N1RkYlBLSGJmLXA4LTZydXVUUV9ZTFdoYk94c2tPME9hTzZYQTNxYlJuRVZVUUNvcWlOaGtnSTRNSEpxekpoUlVCRC1TOFF6UUlCZEtzbGY0dXRVYVYzcFpfUlRjZmZvXw?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스인뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "c04460b812deca02",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 학교 운동장 개선에 외부재원 25억 확보…4개교 새 단장",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDYm10ZUNGT0daaGp4LUtPVktoV04yX2RrMHBnSDVOaGRuaC1SQUdNSkJwV3FhdVRmQUszdVR5c3Y5R3pQa3VwMWZ2SEtvdHNOTmY3WHVCbzhXbGtlVXFv?oc=5",
+   "date": "2026-12-18",
+   "source": "더팩트",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "d119e7b57a5647e3",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 노사갈등 대응 역량 높인다…관리자 66명 노사관계 연수",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NZXVTZThGM3hGRDFTeG9kN0NvMVVyTUJMMEN6ajZMMGdaNWF3VU9vdHIzbGlOeXdWOHBRUUppTi1FM0NGQi02NzFKMlB3QjgtOVRRNUpxZk9iNVVlWDZv?oc=5",
+   "date": "2026-12-18",
+   "source": "더팩트",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "2f527e4f0708dae1",
+   "office": "대구",
+   "office_code": "daegu",
+   "office_full": "대구광역시교육청",
+   "title": "대구시교육청, 2028 대입 개편 앞두고 ‘대학별 주요 사항 분석’ 영상 제작 및 보급",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWOVdzVERpUTQxc0F4bFU0TXVGbnVxTXdQdk9yTmotVlROTTgzYlJ6R01MRmtCU1NGYXkySEkzRkZFT0V5YkJ2enBWdFFMNzVtejg0ag?oc=5",
+   "date": "2026-12-18",
+   "source": "타임뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "진로·입시"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "2d758d94bb0e0246",
+   "office": "대구",
+   "office_code": "daegu",
+   "office_full": "대구광역시교육청",
+   "title": "대구시교육청. 2028학년도 대입전형 대학별 주요 사항 분석 영상 보급",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hekZqeEdic1pnN0dxU205OGNGX0ZsemxYQUE5UGtFSlRHdDBsWExFak16REstbFl1algyVHRUcjBwZ0RaaFJyMTlOUWs3a0FpbzFPZzEwelVLckFqQUc0X0wyTDY2UQ?oc=5",
+   "date": "2026-12-18",
+   "source": "데일리대구경북뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "진로·입시"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "76126420ecb1651c",
+   "office": "대구",
+   "office_code": "daegu",
+   "office_full": "대구광역시교육청",
+   "title": "대구시교육청, 사학 이사장 47곳과 간담회 열어...미래교육 방향 논의",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPdU1OR0JrUWJGakx0V3RBanE3SnE4V0c3WlFrbXRCNWFXN3l4dTNkZ0dKdFo3Mi1oMXZuUHhmdVd4a1hLaDNCLXFES0VTVW1CaXltNXlBWTVYTXd4MExjQ29CbTV6NG9aTHc3cFVyRm4wUGfSAXZBVV95cUxNZkstcUJtbU1FRHlWUHdXb0IwV2s3X2hnYzk3VDlJMHJjUnBIUVNFRmZIQWNJQzNpWDdoeVgyU0tLLVA5XzI1OFN5aXNzSWtlaG1xUEJjallhd1VEY1lpdW5YR2VzWURXak1SMmV1Vklzbi1wNnlB?oc=5",
+   "date": "2026-12-18",
+   "source": "LG헬로비전",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "67b6c88e04577108",
+   "office": "대구",
+   "office_code": "daegu",
+   "office_full": "대구광역시교육청",
+   "title": "[인사] 대구시교육청",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfT3N4NzRlMDdFZkdGdzlGM2NYRUVLSU9nMDl0Z2Rza1VtUE9UQXE3OHoxV3ZiRHN4d0dfaERDaUNmci14Umk1N2RQODNWZ0EteHEyaFZUMC1OdmFzc2xJc1VmeXhZLTZwZjZIdUl1OA?oc=5",
+   "date": "2026-12-18",
+   "source": "서울신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "인사·조직"
    ],
    "collected_at": "2026-12-18"
   },
@@ -436,6 +1341,198 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "ad9dd3639b90626d",
+   "office": "경북",
+   "office_code": "gyeongbuk",
+   "office_full": "경상북도교육청",
+   "title": "경북교육청, 내년 중등교사 335명 선발",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hckFMMGo4OUQyU252U3ZISmF4dktVU3RJQy1rVmp0eFFMWG1TT21ZTEVWdmlJZVdldV9rV0d5ZW5fQlRsVXNxWmRGY2gyeUxKVHhDRTRBZTRRUm0wSEYwSzFDaTFaS21LWGY5WkM0X25pdXY1UVE?oc=5",
+   "date": "2026-12-18",
+   "source": "안동MBC",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "f82dd996f2a7a24d",
+   "office": "경북",
+   "office_code": "gyeongbuk",
+   "office_full": "경상북도교육청",
+   "title": "경북교육청, 종이에 담긴 배움의 기록을 디지털로 잇다",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tVWdmaG9DczZJWnBpbVV5TFZpcS1KWWItX1Fvd2VjTXJQRTV4MGl5LVNTUEpsc05feVdpbDhYNHJmemZ5dGlBWEUzalpaODlRTURXa3JLeC1sSF9nSWRzSFRodUE1dw?oc=5",
+   "date": "2026-12-18",
+   "source": "데일리대구경북뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "AI·디지털"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "9017788060db39aa",
+   "office": "경북",
+   "office_code": "gyeongbuk",
+   "office_full": "경상북도교육청",
+   "title": "[패트롤]경북도-박순범 경북도의회 부의장-경북공무원노조-경북교육청",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTaTJoTVl3bmJqcUE0cWRvcXZoRmYwWTlOdTM4aUJ1bWFwMmJ3bFRaNGtTVnh1UFpxUEFQSERSdFAyZU15SVhzbDlkRnBQci1iemlYeU9XcE9XcWJSRGZuMVVEVQ?oc=5",
+   "date": "2026-12-18",
+   "source": "에너지경제신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "8bdbfcccf08c7c3b",
+   "office": "경북",
+   "office_code": "gyeongbuk",
+   "office_full": "경상북도교육청",
+   "title": "경북교육청 구미에 대구교대 교육실습 대용 부설초 추가 지정",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5faVJiTEVWRzdLNTdoRElYYURPR0oyaVJ0Z3NXR0FPQjdtVi1XSkZWT3JWSjlfUjQyckZLLU51Rk10RlFrbUtaQ25MMl9iSmludmpPZU5ZVWU1QQ?oc=5",
+   "date": "2026-12-18",
+   "source": "경북매일",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "ebef2c74fa79dd7c",
+   "office": "경북",
+   "office_code": "gyeongbuk",
+   "office_full": "경상북도교육청",
+   "title": "버넥트, 경북교육청에 14억 원 규모 교육훈련장비 공급",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MTnpNdEo3MzVQT2lqMGdabXU1bjA0RlpZZDd4Mk10NVFGMVFITlBYNVNiVGdvMHk2a1E4LWszMFJSR0pmVnZPUEIwYjFPQkVHQjJXMGtRU1NVdFRoeGQxcnA4aUtEUVZQZ1lHV0FmZw?oc=5",
+   "date": "2026-12-18",
+   "source": "서울신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "317df57329b55b66",
+   "office": "경북",
+   "office_code": "gyeongbuk",
+   "office_full": "경상북도교육청",
+   "title": "경북교육청, 유아 생태전환교육 전자책 활용법 영상 안내",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UNVNIaWtkUGpmLWFFYzFxTjdUQkl3TEhVTDd2d3RfbncxY3RnR3l4RXdGT19idGljSUZSUlpGdTFncjRyemN6TWRObVBtWlJYSUZZUGdhU0dJRC0xLS1KSDNTUFduUjFkYUo0VWtqeVdlTklZY2ZSX1ZvLVhJLUU?oc=5",
+   "date": "2026-12-18",
+   "source": "경북문화신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "돌봄·유아"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "4313a2c9bf070d16",
+   "office": "경남",
+   "office_code": "gyeongnam",
+   "office_full": "경상남도교육청",
+   "title": "경남교육청, 5개大 손 잡고 '미래 인재' 키운다",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rcmlmU0t5SmxXRXlDbS1xN2xiVjYxVGJUdC04YVpnMVc1VFpabmtKUTNXNEQ3SGFJNnoycVYzS0dTMDVvQ1JvejFvcU1RRU5WaGxDRzB3YllreUQ3QzBmV1ZqSmNWSHMxOHZtaWMxcUpVQdIBdkFVX3lxTE93UG5BTUxsYUpUSTBhdTdVX2Vic211cDZFVmRxdnN6cEJQbmIyQ1dyeWgzSFBqUG12eTV4dDNUdUUzb1NIQnIyMmxUMGFrMzFNeTJUcjEtTmdVQm9tdUpRUzRfUS14ckU2bUlvSTNIN2d5WFpPZ0E?oc=5",
+   "date": "2026-12-18",
+   "source": "LG헬로비전",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "e477582de8580e33",
+   "office": "경남",
+   "office_code": "gyeongnam",
+   "office_full": "경상남도교육청",
+   "title": "[경남소식] 경남교육청, 12월 교육정책관리자회의 개최",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1COVRNeFZXdWQ0cE9McW9laS1RSlE0cElhOGVzQnZyTGU2ZGNJQWxQc3pnNkxnalVZcXN3ZUNFZlotOXVrMHlJZURSWXRDZHFDaUtVQnZOandiSFXSAWBBVV95cUxOaW53Vy16ZkJpX1ZnSjNwOTZMMTh3WjhrS0pzdVcwaHZpZzBqcGFfTUVrUE5KUmQ4NURrZmU4U2FPeEpUUndrdkJEbGY5Zmxua1JBbEhMRDIzRDV3WVhlSm0?oc=5",
+   "date": "2026-12-18",
+   "source": "연합뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "63e7e5414a647b6a",
+   "office": "경남",
+   "office_code": "gyeongnam",
+   "office_full": "경상남도교육청",
+   "title": "경남교육청, 5개 대학과 미래교육 협약…공교육 경쟁력 높인다",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IR3BSX2FiQk1SWW1iSF9ob2NaUUV0dzJqTGZnSmNaWHdFOXdJWTRiX1NHeE9FTGZoRjZfNk1JQWdCUGtzNXpiNDkzTTgyb2QtdGJzbGVtcDJYRzjSAWBBVV95cUxOZFlxa19EdHBVenhUd2JsQUx2U3dfMkhhRVpRTGEyVUNmVHVqbHcxcXkxa3BXbEZqQS0xNTRqOFktdlFBemV1MFJscndXMV9pU21aaHcyWkVpUlluQzk0MGc?oc=5",
+   "date": "2026-12-18",
+   "source": "연합뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "9cf4d13d2c008aa9",
+   "office": "경남",
+   "office_code": "gyeongnam",
+   "office_full": "경상남도교육청",
+   "title": "경남교육청, '2027 경남교육 설명회'…새 비전 '아이의 미래를 여는 경남교육' 선포",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QVGcxUUhnbnpPZVA5QlQ2ZTMtMWZJWTlUbzNBWXhtYzdWTGxFVXl5czJ3X2xjRURHc0FYbkZkVEliU3V1Y3BBQnJxb0stcjFyUHJwZ2dDOFhEaFpCR2ZxUWFNNjRGVVNmYUxXUQ?oc=5",
+   "date": "2026-12-18",
+   "source": "베이비뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "e6e76b44fe65f326",
+   "office": "경남",
+   "office_code": "gyeongnam",
+   "office_full": "경상남도교육청",
+   "title": "경남교육청, 지역대학 공동업무협약",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCYVZuX1ZOT2MwXzFsY3g3LW83MGZReFVnUjIwZEt2TWVwNENySVpKT0pQRWxsTTdxVVlqdHh1Y0RORzl3NU1EZzFXX0h3djU1dWZadjdMa2h2Rk5kZk1qMtIBeEFVX3lxTE80SGlrZDdUTFppU3VsQzJNOHA4NmZVZ2liS25fcENFZXpLbnl6b2doVER2eXczcEZROG1JYWIwZXZEU0tuU2ZpWVdtYnFTX3NtQXFKZ01XWTlkcmFMYzVlQk5BOFF4NVlGbWxHMzlBclI4RHNtQWZCdg?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴시스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "878882be19e04b32",
+   "office": "경남",
+   "office_code": "gyeongnam",
+   "office_full": "경상남도교육청",
+   "title": "경남교육청, 새해 지방공무원 1천347명 인사…승진 196명·전보 872명·신규임용 163명",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RZUxVZmF3cEZfT0tjMnFfd0RGZmFYN21MZjc2UG0tN3U1MUNGOFk0VG1hZUp4LV9ZblRlRl9STjNmY0Zjb1d0cXJGbGRBQTByUXBJTS1MOWhlX0xqblhLUDlxdW1MY0dqY2pYSktR?oc=5",
+   "date": "2026-12-18",
+   "source": "미디어인뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "인사·조직"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "6042c17fff6aa23e",
    "office": "경기",
    "office_code": "gyeonggi",
@@ -468,6 +1565,118 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "7c766896daff3911",
+   "office": "경기",
+   "office_code": "gyeonggi",
+   "office_full": "경기도교육청",
+   "title": "경기도교육청, '벽깨기협력관'에 전직 시의장 등 4명 임명해 본격 운영",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PUkF0TlFienZKU29CT2RCcm1CWDlIRElhdnBkZTY0SU1aZWE1eHdWdGZKcmRCWjAxbHJKdnFwNnlYTVBvLXZlcWxCTVRRNzlHdUp6djl2WkxTVlAyX3E4clpCT3hVYm03WExtdld3?oc=5",
+   "date": "2026-12-18",
+   "source": "국제뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "935fcc49d66a4f7e",
+   "office": "경기",
+   "office_code": "gyeonggi",
+   "office_full": "경기도교육청",
+   "title": "경기도교육청, 경기교총과 교원 처우·근무 여건 개선 교섭",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5a3BOSnVWOEpsVWJoZUQyb19UYVp3Q3pvR1RPVkZvcjBEd09aM3RsSmx1ZnM5MlpvVE5tZDdvZnRxTHdJbEJNSTkyeUNFSjMzVE9NZDBSMVlDQkxTYk15M0FMbE1MeW51aTgxLWhR?oc=5",
+   "date": "2026-12-18",
+   "source": "국제뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "737448e08da9df03",
+   "office": "경기",
+   "office_code": "gyeonggi",
+   "office_full": "경기도교육청",
+   "title": "“지역교육 협력 강화”...경기도교육청, 전국 첫 ‘벽깨기협력관’ 임명",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxclJ1a3hBTkNraTlvRndQOGRUZ3I0S090ak5aWFhkeG94M3IyWFFOQWFUMFZYZHMtNlFyTGZQSGdNbEpNNTBqZ18tVVZFUnZWTXZSWQ?oc=5",
+   "date": "2026-12-18",
+   "source": "세계일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "3da58d028cd6644a",
+   "office": "경기",
+   "office_code": "gyeonggi",
+   "office_full": "경기도교육청",
+   "title": "경기도교육청, 벽깨기협력관 4명 임명",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XeS1CVVd2ZGh6NG91Q1lFT202X1NweHN5cTBnVUwtNS1YSHRMNU5FeFpFS0xCZzNORHJ0aFZuemU3RXlJWTFMemhsN1BkdERvVEVVY0hsdEpGYjFFVENiNENXa1AzdzU4d21wQ9IBcEFVX3lxTE8xc3VFMm5qcG5VeEd4eFE5MFF4bXItczhLQURpYWZZWEprTjA4T1ZxS0x3U3d4VjNwbW1WTnViQURSdy13UzlCa2d4R1ZaQjdHa21Gd096b3RzUzYxYjRNSXlMZVBnUnVac3pTTDJmSlk?oc=5",
+   "date": "2026-12-18",
+   "source": "교육언론[창]",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "3072cdfde252d07c",
+   "office": "경기",
+   "office_code": "gyeonggi",
+   "office_full": "경기도교육청",
+   "title": "경기도교육청, 다자녀 교육비 부담 줄이고 돌봄 지원 강화 나선다",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcWJJZmdkNFNmN1R4Q3VJODRXRXN3OTNDWFNYd0UtdXl6bVVhbldzMHJVQ25JUG5kc3IyRjVlQktYNFZ2XzdMQURET3B5TTNManBhcVp2aktXTHJ1MUtseWFIUzM3RHNzSy1iOFpR?oc=5",
+   "date": "2026-12-18",
+   "source": "국제뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "돌봄·유아"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "3e8ff3124ea90ae6",
+   "office": "경기",
+   "office_code": "gyeonggi",
+   "office_full": "경기도교육청",
+   "title": "경기도교육청·경기교총, 교원 근무 여건 개선 교섭 본격화",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91TklucXFyMEQwanpRM0d1N0VJNUpmOXp0QlZhOUUwZE1qdjh5MURQYnlFWDQxUkxiMWZrekpwYzgzWGk4d1JtaGRwUHZJMkVsdy1CZ3hLZm81dHllYnBhRA?oc=5",
+   "date": "2026-12-18",
+   "source": "메트로신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "87d3af020b3b2282",
+   "office": "경기",
+   "office_code": "gyeonggi",
+   "office_full": "경기도교육청",
+   "title": "어깨동무 연예인 봉사단, 경기도교육청 '드림 ON' 콘서트 성료...500여 청소년과 꿈 나눴다",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PWWdqZVQyX0I1cms1QkRZUVBUU25wLWwzT2ZWcXk4THItQTN4RF9uMkFMQ0w4VmMwbWhoN0hnQXUzOHBkd2tvZkpXclcxamJKLURJRFdJYUl6bXRYZm5NRnB0WnRYNmZGRE9MRkpR?oc=5",
+   "date": "2026-12-18",
+   "source": "국제뉴스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "학생자치·참여"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "21af5218c418ab11",
    "office": "강원",
    "office_code": "gangwon",
@@ -492,6 +1701,22 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fM3A5eExlb0FsM1dUUklFT0NZRTNkSXhaMlBpWFhqaUtsTkViek5jblZ4UXA2NFBsMTBEMWY0bkdfX3dudnpBa1lQOS1BaGFQbW51UExKMlUwQm1lUlZkZFpzRG1DaEFW?oc=5",
    "date": "2026-12-18",
    "source": "강원신문",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "인사·조직"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "05ec70a12e868a93",
+   "office": "강원",
+   "office_code": "gangwon",
+   "office_full": "강원특별자치도교육청",
+   "title": "강원교육청, 지방공무원 686명 정기인사 단행",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yalhUWTdySHBnclE0QmxVWE1pMFNUV3BrS05JM2VTekRURTJDZXd2Nk04QmR1alhaNktKbUNSSTlaY2tXLVRidEwyZzhUNHJVbWZOcWU2bmdqdGI4TzM4enV3TkFTdWZscG9XNWM2YzU?oc=5",
+   "date": "2026-12-18",
+   "source": "신아일보",
    "kind": "뉴스",
    "summary": "",
    "tags": [
@@ -1198,6 +2423,22 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "b25b98dc6963d0b8",
+   "office": "충남",
+   "office_code": "chungnam",
+   "office_full": "충청남도교육청",
+   "title": "충남교육청, 작은 학교 교육 성과 공유…5개년 지원 종합계획에 반영",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoaGdlNEdDMWJpMlpEYmQ4OXd3YmJwQ19YbWQ0WlhSTnhOZkQtTGVKYk9ybWZZc3BQb1l2TGR6NUs5MW84akZIR1dKVnM5SFZoRDVrdm9Hc1VWYUNQWFFLM2dKYXZNbTVoTVE?oc=5",
+   "date": "2026-12-17",
+   "source": "뉴스티앤티",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "f54a0da480234071",
    "office": "제주",
    "office_code": "jeju",
@@ -1714,6 +2955,23 @@
    "summary": "",
    "tags": [
     "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "9b53b94415b6e587",
+   "office": "전북",
+   "office_code": "jeonbuk",
+   "office_full": "전북특별자치도교육청",
+   "title": "전북교육청, 19일 대입 정시 지원 입시설명회",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WWTFVNzg2UzR0UlBqaUZHdlJfOEpsZk1vTzBEVWh6X1lmZzV4TmJXWVhoUnVlb2I3LThpMEtvT3Fiek5VbjBCczk0UkNLYXI3Q0VEVWxhY1dSenNTd3pjSmV5X1lrWUplVkhfR3AxZno?oc=5",
+   "date": "2026-12-17",
+   "source": "SK브로드밴드 회사소개",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "진로·입시",
+    "예산·시설"
    ],
    "collected_at": "2026-12-18"
   },
@@ -2248,6 +3506,22 @@
    "collected_at": "2026-12-18"
   },
   {
+   "id": "059d0f09a09ee875",
+   "office": "울산",
+   "office_code": "ulsan",
+   "office_full": "울산광역시교육청",
+   "title": "울산시교육청, 남구종합사회복지관과 ‘스윙스 야구단’ 지원 맞손",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qMEplc0FGRDgxYnJEbFM2VldxTWl5RkJkZFZTbk5UTjFHb3d4M2ZTQ2tZTXBEWTZWMDFQNHlDQkItbXNkcUoyNjJoTGFSTnhEZnAzU0t4cFNhcWJ1WVdYUW8zVFd1Q2ZHdF9oTTN3?oc=5",
+   "date": "2026-12-17",
+   "source": "울산종합일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "8cab52608e5a3829",
    "office": "세종",
    "office_code": "sejong",
@@ -2390,6 +3664,22 @@
    "tags": [
     "행사·시상",
     "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "d1e9a4fc261071e2",
+   "office": "세종",
+   "office_code": "sejong",
+   "office_full": "세종특별자치시교육청",
+   "title": "부패문화 청산 나선 세종시·대전시·충남도 청렴도 “개선”…대전·세종교육청은 “후퇴”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9URV8yTmcwbmtEQW1HLUZuclh3OWVmQXYydXNGbDl0bHdwcUNyX2VaSVZpSFN3YnlLUnItZDFSSnAzUU1lbWpDYmpYazVBRmxOeUtOVVB4ekhvXzIyYTdweVJUR20zR3N2U21HQg?oc=5",
+   "date": "2026-12-17",
+   "source": "이세종경제",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
    ],
    "collected_at": "2026-12-18"
   },
@@ -8061,6 +9351,22 @@
     "기타"
    ],
    "collected_at": "2026-12-17"
+  },
+  {
+   "id": "beecd9257416acd9",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 2026년 대전행복이음 마을교육공동체 운영 성과공유회 개최",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25ZX2kzb2lLck1pVG9IcmprcHJJXzlSTFU2bjE4dTQ5d2NzYS1Pank1TG9LY1ZydUJ6SGtKOE9mUWY3SVA1WTdtZFl4b3RzbkZYdXBlc1FaWmwyLU1IRkZSMkU5bTFobV9ER2NZamlROHZUZjY5dERIS241TEozaXZLYS1DWG03UGF0Y0J1M2dHT0h2cHZDXzRyQU45MktuQVJweA?oc=5",
+   "date": "2026-12-16",
+   "source": "미디어투데이",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
   },
   {
    "id": "e9f8a4a7e8225a41",
@@ -13917,6 +15223,22 @@
    "summary": "",
    "tags": [
     "교원·연수"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
+   "id": "8aceff536af508d0",
+   "office": "대전",
+   "office_code": "daejeon",
+   "office_full": "대전광역시교육청",
+   "title": "대전시교육청, 2027학년도 대전 학생 밥상이 달라진다! 무상급식 단가 인상에 고3 석식까지",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOHBrMU9vSGpPTTVpeFZ1elhDZEpCQ3ZjaFJMT3JXNE54WUdFLWZUWDRDYXFzeVZsY2x3ME1FVDcwcTlHc2FlSWF2c0xjRGlLY1dVUW9HWjdGdHdxS21UaUFfcUNxZmhIMmlVc1UwRVZSbVhvRnVRandUWDNadXNmZWV1OTBXa2ZJd1hXZWR3NzlOdnVvV3dPQzIzb0tUNk8zdnNRVQ?oc=5",
+   "date": "2026-12-15",
+   "source": "미디어투데이",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "예산·시설"
    ],
    "collected_at": "2026-12-18"
   },
@@ -30081,6 +31403,22 @@
    "collected_at": "2026-12-15"
   },
   {
+   "id": "cf9e25beda238cf5",
+   "office": "제주",
+   "office_code": "jeju",
+   "office_full": "제주특별자치도교육청",
+   "title": "인천시교육청, 제주교육청·제주4·3평화재단과 역사·평화·인권교육 업무협약",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02QmhIeGU1bzIxSUMwR2stbTFnTE9rZTVYS1gxd0FmRE9ra3hBYllMcUhpZkFSZlY5cUdiR2JER0NYVDh0Umo3eW84Sm44OUVQdGN6UVl3?oc=5",
+   "date": "2026-12-10",
+   "source": "인천타임스",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "행사·시상"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "0cf22ee2275360cd",
    "office": "전북",
    "office_code": "jeonbuk",
@@ -35042,6 +36380,22 @@
     "행사·시상"
    ],
    "collected_at": "2026-12-11"
+  },
+  {
+   "id": "ce18712ac9140767",
+   "office": "충북",
+   "office_code": "chungbuk",
+   "office_full": "충청북도교육청",
+   "title": "충북교육청, 교과 경계 넘는 AI 융합교육 성과 나눈다",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FOXZPU3F4c1EtdXNYSlJGRVlyYUJLam56UDlYZXZMVW9FRlZ6T1c4dTJ0U1BtSnlzSHlzQ0x2allLZFQzeThmRXRsaG5feE9fVlRGd0x6ZExWUQ?oc=5",
+   "date": "2026-12-09",
+   "source": "블로그",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "AI·디지털"
+   ],
+   "collected_at": "2026-12-18"
   },
   {
    "id": "a9077beb329aabf1",
@@ -55936,6 +57290,22 @@
    "collected_at": "2026-12-06"
   },
   {
+   "id": "08c549b8334add90",
+   "office": "대구",
+   "office_code": "daegu",
+   "office_full": "대구광역시교육청",
+   "title": "대구광역시교육청, 올해의 과학교사상 4명 선정",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyeURUMHd0Vmk0MXRkYXFuT0tfV1Zpa3FNQVUwX2lxUlVlU1FnZkdGX09wblYza19TeDBxYWpMblM2X2VHWndjU2dBa1hNMEYxNEVndFdmLVFOTEVWM2VPZnlpZkU4RDg?oc=5",
+   "date": "2026-12-05",
+   "source": "국제i저널",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
+  },
+  {
    "id": "31b345289dbadf1e",
    "office": "경남",
    "office_code": "gyeongnam",
@@ -56272,6 +57642,22 @@
     "교육과정·수업"
    ],
    "collected_at": "2026-12-06"
+  },
+  {
+   "id": "a3a1472f15eaa32e",
+   "office": "강원",
+   "office_code": "gangwon",
+   "office_full": "강원특별자치도교육청",
+   "title": "강원교육청, 제1기 인재성장협의체 출범…지역 인재 육성 협력",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14cWpaZlBzMTBkZzRyS0phX2JjenltVnlWVEpITVdTcmUxNHp2bVk2N2gxUDVCZHY5MldNUVFISjQzUW5LRWtlaTVjUnY0V294V2NNNGpTYnItSkQzLXZfMEN6cmEyQ1pNdnJUNHgweVh0Rkk?oc=5",
+   "date": "2026-12-05",
+   "source": "동방일보",
+   "kind": "뉴스",
+   "summary": "",
+   "tags": [
+    "기타"
+   ],
+   "collected_at": "2026-12-18"
   },
   {
    "id": "2322acfea734a727",
